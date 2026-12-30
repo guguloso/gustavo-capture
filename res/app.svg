@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+  <defs>
+    <linearGradient id="tile" x1="28" y1="16" x2="228" y2="240" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#20232b"/>
+      <stop offset="1" stop-color="#0c0e13"/>
+    </linearGradient>
+    <linearGradient id="lens" x1="100" y1="101" x2="156" y2="157" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#39d5ff"/>
+      <stop offset="0.52" stop-color="#487bff"/>
+      <stop offset="1" stop-color="#a55cff"/>
+    </linearGradient>
+  </defs>
+  <rect x="9" y="9" width="238" height="238" rx="58" fill="url(#tile)"/>
+  <rect x="10.5" y="10.5" width="235" height="235" rx="56.5" fill="none" stroke="#3a3d47" stroke-width="3"/>
+
+  <!-- Three small lights keep the Customizer family resemblance. -->
+  <circle cx="104" cy="45" r="5" fill="#9b62ff"/>
+  <circle cx="128" cy="45" r="5" fill="#34cfff"/>
+  <circle cx="152" cy="45" r="5" fill="#41d98b"/>
+
+  <!-- Viewfinder corners frame the captured area. -->
+  <g fill="none" stroke="#e8edf6" stroke-linecap="round" stroke-linejoin="round" stroke-width="11">
+    <path d="M68 101V78a6 6 0 0 1 6-6h23"/>
+    <path d="M159 72h23a6 6 0 0 1 6 6v23"/>
+    <path d="M68 155v23a6 6 0 0 0 6 6h23"/>
+    <path d="M159 184h23a6 6 0 0 0 6-6v-23"/>
+  </g>
+
+  <!-- Lens mark, with a small red record light. -->
+  <circle cx="128" cy="128" r="35" fill="#141821" stroke="#dce5f4" stroke-width="9"/>
+  <circle cx="128" cy="128" r="23" fill="url(#lens)"/>
+  <circle cx="128" cy="128" r="8" fill="#f6fbff"/>
+  <circle cx="190" cy="78" r="12" fill="#ff536d"/>
+  <circle cx="186.5" cy="74.5" r="3.5" fill="#ffdce2" opacity=".9"/>
+</svg>

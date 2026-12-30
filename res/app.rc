@@ -1,0 +1,13 @@
+1 ICON "app.ico"
+1 VERSIONINFO
+FILEVERSION 4,0,0,0
+PRODUCTVERSION 4,0,0,0
+FILEFLAGSMASK 0x3f
+FILEFLAGS 0
+FILEOS 0x40004
+FILETYPE 1
+BEGIN
+ BLOCK "StringFileInfo" BEGIN BLOCK "041604B0" BEGIN VALUE "FileDescription", "Gustavo Captura" VALUE "ProductName", "Gustavo Captura" VALUE "FileVersion", "4.0" VALUE "ProductVersion", "4.0" VALUE "CompanyName", "Gustavo (guguloso)" VALUE "LegalCopyright", "Licenca MIT, 2026 guguloso" VALUE "InternalName", "GustavoCaptura" VALUE "OriginalFilename", "GustavoCaptura.exe" VALUE "Comments", "Replay, gravacao e prints" END END
+ BLOCK "VarFileInfo" BEGIN VALUE "Translation", 0x416, 1200 END
+END
+
